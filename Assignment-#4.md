@@ -1,10 +1,10 @@
 # Index
 1) Abstract
 2) Introduction
- ~ What is project about
+- What is project about
 3) Methodology
- ~ Tables
- ~ Queries
+-  Tables
+-  Queries
 4) Results
 5) Conclusion
 # Abstract
